@@ -1,6 +1,7 @@
 # UI Schematic
 
-picture of figma schematic goes here
+[UI_Frames.pdf](https://github.com/CMPUT301F22T31/FoodCart/files/9768057/UI_Frames.pdf)
+
 
 # Ingredient Storage
 
@@ -75,4 +76,6 @@ As a meal planner, I want to add ingredients I have picked up to my ingredient s
 
 # Prototype
 
-video of figma prototype
+(temporary link to prototype)
+
+https://www.figma.com/proto/xYdSwM159WTgfN6ggza92m/Untitled?node-id=22%3A50&scaling=scale-down&page-id=0%3A1&starting-point-node-id=0%3A3&show-proto-sidebar=1
