@@ -1,7 +1,12 @@
 # UI Schematic
 
-[UI_Frames.pdf](https://github.com/CMPUT301F22T31/FoodCart/files/9768057/UI_Frames.pdf)
+![UI_FLOW.png](https://user-images.githubusercontent.com/60589256/195688677-c4144ccf-9a83-4182-9ef8-dd2e803e9258.png)
 
+[UI Prototype on Figma](https://www.figma.com/proto/xYdSwM159WTgfN6ggza92m/Untitled?node-id=22%3A50&scaling=scale-down&page-id=0%3A1&starting-point-node-id=0%3A3&show-proto-sidebar=1)
+
+[UI Schematic on Figma](https://www.figma.com/file/xYdSwM159WTgfN6ggza92m/Untitled?node-id=0%3A1)
+
+[UI Prototype Video Demonstration](https://user-images.githubusercontent.com/60589256/195684614-46d91879-089a-43b5-9234-2d4dd13ca28e.mp4)
 
 # Ingredient Storage
 
@@ -73,11 +78,3 @@ As a meal planner, I want to note that I have picked up an ingredient on the sho
 
 ### US 04.05.01
 As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit.
-
-# Prototype
-
-(temporary link to prototype)
-
-https://www.figma.com/proto/xYdSwM159WTgfN6ggza92m/Untitled?node-id=22%3A50&scaling=scale-down&page-id=0%3A1&starting-point-node-id=0%3A3&show-proto-sidebar=1
-
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FxYdSwM159WTgfN6ggza92m%2FUntitled%3Fnode-id%3D27%253A100%26scaling%3Dscale-down%26page-id%3D0%253A1%26starting-point-node-id%3D0%253A3%26show-proto-sidebar%3D1" allowfullscreen></iframe>
