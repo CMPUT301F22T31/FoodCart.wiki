@@ -79,3 +79,5 @@ As a meal planner, I want to add ingredients I have picked up to my ingredient s
 (temporary link to prototype)
 
 https://www.figma.com/proto/xYdSwM159WTgfN6ggza92m/Untitled?node-id=22%3A50&scaling=scale-down&page-id=0%3A1&starting-point-node-id=0%3A3&show-proto-sidebar=1
+
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FxYdSwM159WTgfN6ggza92m%2FUntitled%3Fnode-id%3D27%253A100%26scaling%3Dscale-down%26page-id%3D0%253A1%26starting-point-node-id%3D0%253A3%26show-proto-sidebar%3D1" allowfullscreen></iframe>
