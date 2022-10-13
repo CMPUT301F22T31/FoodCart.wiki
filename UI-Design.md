@@ -1,6 +1,6 @@
 # UI Schematic
 
-![UI_FLOW.png](https://user-images.githubusercontent.com/60589256/195688677-c4144ccf-9a83-4182-9ef8-dd2e803e9258.png)
+![UI_FLOW](https://user-images.githubusercontent.com/60589256/195693106-3e67ebf1-a083-4472-993f-02db31806e50.png)
 
 [UI Prototype on Figma](https://www.figma.com/proto/xYdSwM159WTgfN6ggza92m/Untitled?node-id=22%3A50&scaling=scale-down&page-id=0%3A1&starting-point-node-id=0%3A3&show-proto-sidebar=1)
 
