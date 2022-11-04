@@ -4,7 +4,7 @@ Week of 23rd October:
 
 Week of 30th October:
 1. Ahmed was involved in the creation of the UML State diagrams, and database connection to recipe and ingredient add/edit/delete functionality.
-2. Ashley was involved in .
+2. Ashley was involved in adding a delete button, fixing minor layout issues, and adding sort feature.
 3. Alfred was involved in developing the Recipe Class, Recipe Activity and the buttons to switch between activities. Intent Testing for Ingredients was developed by Alfred.
 4. Arsh was involved in developing Recipe Fragment, cleaned Recipe Class to suit Fragment and Recipe Activity to integrate fragment. Intent Testing for Recipe was developed by Arsh.
 5. The team also prepared sprint planning.
