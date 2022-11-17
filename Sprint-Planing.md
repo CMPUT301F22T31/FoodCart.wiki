@@ -9,3 +9,15 @@ Week of 30th October:
 4. Arsh was involved in developing Recipe Fragment, cleaned Recipe Class to suit Fragment and Recipe Activity to integrate fragment. Intent Testing for Recipe was developed by Arsh.
 5. The team also prepared sprint planning.
 6. Team was simultaneously fixing the code to align with the TA feedback from previous parts of the project.
+
+Week of 13th November:
+Alfred - Meal Plan UI
+Ashley - ShoppingList UI
+Ahmed - Database for ShoppingList and Meal Plan
+Arsh - Add ingredients to Recipe, fixing camera
+
+TimeLine
+- Meal Plan UI done by 11/16
+- Everything done for Recipe by 11/19( Testing pending)
+- View ShoppingList by 11/19
+- Framework and basic functionality done by 11/23
