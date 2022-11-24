@@ -17,7 +17,11 @@ Ahmed - Database for ShoppingList and Meal Plan
 Arsh - Add ingredients to Recipe, fixing camera
 
 TimeLine
-- Meal Plan UI done by 11/16
-- Everything done for Recipe by 11/19( Testing pending)
-- View ShoppingList by 11/19
-- Framework and basic functionality done by 11/23
+- Meal Plan UI done by 11/16 - Done
+- Everything done for Recipe by 11/19( Testing pending) - Done
+- View ShoppingList by 11/19 - WIP
+- Framework and basic functionality done by 11/23 -WIP
+
+Week of 20th November:
+Arsh - Revise CRC to include RecipeIngredients Activity, Fix Sort for Recipe and Ingredients, Intent Testing
+Alfred - Meal Plan Completion and help on Intent testing Later
