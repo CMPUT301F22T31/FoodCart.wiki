@@ -24,4 +24,4 @@ TimeLine
 
 Week of 20th November:
 Arsh - Revise CRC to include RecipeIngredients Activity, Fix Sort for Recipe and Ingredients, Intent Testing
-Alfred - Meal Plan Completion and help on Intent testing Later
+Alfred - Meal Plan Completion and help on Intent testing Later, Ashley - Finish connecting shopping list to meal plan and convert to ingredient fragment
