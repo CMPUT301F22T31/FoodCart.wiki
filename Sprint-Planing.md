@@ -24,5 +24,6 @@ Arsh - Add ingredients to Recipe, fixing camera
 
 ## Week of 20th November:
 Arsh - Revise CRC to include RecipeIngredients Activity, Fix Sort for Recipe and Ingredients, Intent Testing
+Arsh - UPDATE: Everything Except Intent Testing Done!
 Alfred - Meal Plan Completion and help on Intent testing Later, Ashley - Finish connecting shopping list to meal plan and convert to ingredient fragment
 Ahmed - Mealplan database connection and debugging shopping list if time permits then UML diagram updates
