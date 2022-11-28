@@ -21,7 +21,6 @@ Arsh - Add ingredients to Recipe, fixing camera
 - Everything done for Recipe by 11/19( Testing pending) - Done
 - View ShoppingList by 11/19 - WIP
 - Framework and basic functionality done by 11/23 -WIP
-- UPDATE (28th November): Everything done!
 
 ## Week of 20th November:
 1. Arsh - Revise CRC to include RecipeIngredients Activity, Fix Sort for Recipe and Ingredients, Intent Testing
@@ -32,4 +31,4 @@ c. Arsh - UPDATE: Unit Testing deprecated methods replaced and comments added
 a. Alfred - UPDATE: MealPlan Completed.
 b. Alfred - UPDATE: ShoppingList Completed
 c. Alfred - UPDATE: Javadocs created
-3. Ahmed - database code refactoring, Meal-plan completion, UML diagram updates, Javadocs for Meal-plan and ShoppingList
+3. Ahmed - database code refactoring (CUS 3.3, 4.3), Meal-plan completion (US 3.2, 3.1), UML diagram updates (CUS 3.5, 4.5), Javadocs for Meal-plan and ShoppingList (CUS 3.4, 4.4). 
