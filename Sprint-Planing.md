@@ -21,6 +21,7 @@ Arsh - Add ingredients to Recipe, fixing camera
 - Everything done for Recipe by 11/19( Testing pending) - Done
 - View ShoppingList by 11/19 - WIP
 - Framework and basic functionality done by 11/23 -WIP
+- UPDATE (28th November): Everything done!
 
 ## Week of 20th November:
 1. Arsh - Revise CRC to include RecipeIngredients Activity, Fix Sort for Recipe and Ingredients, Intent Testing
