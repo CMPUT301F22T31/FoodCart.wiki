@@ -27,4 +27,4 @@ Arsh - Add ingredients to Recipe, fixing camera
 a. Arsh - UPDATE: Everything Except Intent Testing Done!
 b. Arsh - UPDATE: Intent Testing complete
 2. Alfred - Meal Plan Completion and help on Intent testing Later, Ashley - Finish connecting shopping list to meal plan and convert to ingredient fragment
-3. Ahmed - Mealplan database connection and debugging shopping list if time permits then UML diagram updates
+3. Ahmed - database code refactoring, Meal-plan completion, UML diagram updates, Javadocs for Meal-plan and ShoppingList
